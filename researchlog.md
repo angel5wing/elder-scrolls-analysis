@@ -7,7 +7,7 @@ https://git.arts.ac.uk/22045633/ml-submission/assets/956/c740114f-b46f-4c14-9f65
 
 The results, whilst being a garbled mess, were still very interesting! The model did essentially 'learn' _something_ over the course of its training epochs, at least to some degree — the training loss value started at 4.3 and steadily decreased to around 0.84. 
 
-<img src="https://git.arts.ac.uk/22045633/ml-submission/assets/956/41671069-d82a-4128-9b24-fe3a8ce1c032" width=400>
+<img src="https://git.arts.ac.uk/22045633/ml-submission/assets/956/41671069-d82a-4128-9b24-fe3a8ce1c032" width=500>
 
 
 <img src="https://git.arts.ac.uk/22045633/ml-submission/assets/956/1f777e63-3a41-42eb-97f6-3246decb454e" width=500>
