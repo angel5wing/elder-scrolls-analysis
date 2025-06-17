@@ -14,7 +14,7 @@ The results, whilst being a garbled mess, were still very interesting! The model
 
 
 
-I think the most promising takeaway from this initial experiment reveals itself in the linguistic patterns of the Imperial Guard character — although completely incoherent, its underlying structure does _feel_ different and more methodical to other character profiles, e.g., the babbling produced by the more inquisitive Mage dialogue. I can't explan it but it does!
+I think the most promising takeaway from this initial experiment reveals itself in the linguistic patterns of the Imperial Guard character — although completely incoherent, its underlying structure does _feel_ different and more methodical to other character profiles, e.g., the babbling produced by the more inquisitive Mage dialogue. I can't explain it but it does!
 
 Similarly, I found it interesting how well my model seemed to 'learn' these different distinctions in character based on very little training data.
 
