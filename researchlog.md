@@ -32,12 +32,23 @@ that this is a common problem and implementing clear and consistent formatting r
 This structure maintains much clearer boundaries between these different types of information and provides some context
 for each conversation, which will become more important later when I expand the dataset and add all sorts of dialogue from all over the game. It works by using special brackets and explicit markers to create **token boundaries** — these help the model understand when it's processing identity information versus when it's generating dialogue. 
 
-My next step involved slightly editing my existing training pipeline (adapted from our Week 5 exercises) as I needed to ensure my model would learn to treat these special tokens like `[CHARACTER:]` and `[DIALOGUE START]` as meaningful boundaries rather than just random character sequences. I created a hybrid tokenization system using a `StucturedTokenizer()` class that designates 
-specific words (e.g., `[CHARACTER:]`, `[DIALOGUE START]`, `[DIALOGUE END]` as structural markers that should be treated/processed
-as atomic units. I figured this would be an overall improvement to my training pipeline because it would treat `[CHARACTER:]` as a single semantic unit that (should) activate specific behavioural patterns, rather than just learning statistical relationships between individual characters.
-
 <p align="center">
   <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/74e9f762-5c78-4970-91a9-316ea2cc143a width="500">
 </p>
+
+My next step involved slightly editing my existing training pipeline (adapted from our Week 5 exercises) as I needed to ensure my model would learn to treat these special tokens like `[CHARACTER:]` and `[DIALOGUE START]` as meaningful boundaries rather than just random character sequences. I created a hybrid tokenization system using a `StucturedTokenizer()` class that designates 
+specific words (e.g., `[CHARACTER:]`, `[DIALOGUE START]`, `[DIALOGUE END]` as structural markers that should be treated/processed
+as atomic units. I figured this would be an overall improvement to my training pipeline because it would treat `[CHARACTER:]` as a single semantic unit that (should) activate specific behavioural patterns, rather than learning statistical relationships between individual characters.
+
+![output_2](https://git.arts.ac.uk/22045633/ml-submission/assets/956/301f2d74-2c9d-4d18-9a86-9cfda7646506)
+
+
+Well, my research definitely wasn't for nothing because these changes really did improve the quality of my outputs!
+Most importantly, it seems like my model has effectively internalised the semantic boundaries established by my `StucturedTokenizer()` class. This is supported by the training loss values dropping from 4.75 to 0.73, which indicates strong pattern learning! I still didn't want to let myself get too excited because the outputs were still incoherent gibberish, but I figured this was because my dataset was really small (I was only experimenting around with this approach at this stage), and my code had only extracted 41 individual characters for dialogue content during training, which is pretty constrained!
+
+<p align="center">
+  <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/cede9240-8942-4920-b69e-f0e123941062 width="300">
+</p>
+
 
 
