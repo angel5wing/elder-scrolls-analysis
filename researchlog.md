@@ -3,7 +3,9 @@
 My development process began by adapting the nanoGPT exercises from Week Five and reformatting the code to work with character-specific dialogue data instead of raw Shakespeare text. I found [lots of resources online](https://en.uesp.net/wiki/Oblivion:Generic_Dialogue) for creating my own 'dataset' using real exercepts from Oblivion's Radiant AI dialogue system. At this point, I didn't know what I was getting myself into, and I just wanted to try reformatting these small dialogue samples as training sequences to feed into the same nanoGPT model from our homework exercises. I kept things
 very simple and only included two bits of data pertaining to the class of the character speaking as well as their accompanying dialogue.
 
-<img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/013cff4d-83d2-44f2-ae93-80448306e2fd width="500">
+<p align="center">
+  <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/013cff4d-83d2-44f2-ae93-80448306e2fd width="600">
+</p>
 
 The results, whilst being a garbled mess, were still very interesting! The model did essentially 'learn' _something_ over the course of its training epochs, at least to some degree — the training loss value started at 4.3 and steadily decreased to around 0.84. 
 
@@ -18,4 +20,7 @@ However, these results confirmed a few suspicions I had in the back of my mind a
 limited amount of data. These outputs clearly show a lack of understanding that "Class:" and "Dialogue:" represent different types of information that should be processed accordingly. Instead, my current model is treating these entire training sequences as a continuous stream of text to predict. I think when it comes across certain characters who have a bit more training data on them (such as the Imperial Guards), it learns _some_ statistical patterns about their speech, but it doesn't develop a deeper understanding that class designations should fundamentally influence how the dialogue portion gets generated.
 
 I started thinking a bit deeper about my current data structure and began to research how Transformer architectures and
-other natural language processing models organise different types of data and their relationships.
+other natural language processing models organise different types of data and their relationships. Essentially I learned
+that this is a common problem and implementing clear and consistent formatting rules (especially to datasets you're curating yourself) can dramatically improve your outputs, so I restructured my data to look like this!
+
+
