@@ -1,5 +1,5 @@
 ## Research Log
-### Phase 1 — Adapting Existing Infrastructures
+### Phase 1 — Adapting Existing Infrastructure
 My development process began by adapting the nanoGPT exercises from Week Five and reformatting the code to work with character-specific dialogue data instead of raw Shakespeare text. I found [lots of resources online](https://en.uesp.net/wiki/Oblivion:Generic_Dialogue) for creating my own 'dataset' using real exercepts from Oblivion's Radiant AI dialogue system. At this point, I didn't know what I was getting myself into, and I just wanted to try reformatting these small dialogue samples as training sequences to feed into the same nanoGPT model from our homework exercises. I kept things
 very simple and only included two bits of data pertaining to the **class** of the **character speaking** as well as their accompanying **dialogue**.
 
@@ -19,6 +19,8 @@ I think the most promising takeaway from this initial experiment reveals itself 
 However, these results confirmed a few suspicions I had in the back of my mind about this current approach, even with its
 limited amount of data. These outputs clearly show a lack of understanding that `"Class:"` and `"Dialogue:"` represent different types of information that should be processed accordingly. Instead, my current model is treating these entire training sequences as a continuous stream of text to predict. I think when it comes across certain characters who have a bit more training data on them (such as the Imperial Guards), it learns _some_ statistical patterns about their speech, but it doesn't develop a deeper understanding that class designations should fundamentally influence how the dialogue portion gets generated.
 
+### Phase 2 — Data Structure Experimentation
+
 I started thinking a bit deeper about my current data structure and began to research how Transformer architectures and
 other natural language processing models organise different types of data and their relationships. Essentially I learned
 that this is a common problem and implementing clear and consistent formatting rules (especially to datasets you're curating yourself) can dramatically improve your outputs, so I restructured my data to look like this!
@@ -36,9 +38,7 @@ for each conversation, which will become more important later when I expand the 
   <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/74e9f762-5c78-4970-91a9-316ea2cc143a width="400">
 </p>
 
-My next step involved slightly editing my existing training pipeline (adapted from our Week 5 exercises) as I needed to ensure my model would learn to treat these special tokens like `[CHARACTER:]` and `[DIALOGUE START]` as meaningful boundaries rather than just random character sequences. I created a hybrid tokenization system using a `StucturedTokenizer()` class that designates 
-specific words (e.g., `[CHARACTER:]`, `[DIALOGUE START]`, `[DIALOGUE END]` as structural markers that should be treated/processed
-as atomic units. I figured this would be an overall improvement to my training pipeline because it would treat `[CHARACTER:]` as a single semantic unit that (should) activate specific behavioural patterns, rather than learning statistical relationships between individual characters.
+My next step involved slightly editing my existing training pipeline (adapted from our Week 5 exercises) as I needed to ensure my model would learn to treat these special tokens like `[CHARACTER:]` and `[DIALOGUE START]` as meaningful boundaries rather than just random character sequences. I created a hybrid tokenization system using a `StucturedTokenizer()` class that designates specific words (e.g., `[CHARACTER:]`, `[DIALOGUE START]`, `[DIALOGUE END]` as structural markers that should be treated/processed as atomic units. I figured this would be an overall improvement to my training pipeline because it would treat `[CHARACTER:]` as a single semantic unit that (should) activate specific behavioural patterns, rather than learning statistical relationships between individual characters.
 
 <p align="center">
   <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/301f2d74-2c9d-4d18-9a86-9cfda7646506) width="700">
@@ -46,11 +46,16 @@ as atomic units. I figured this would be an overall improvement to my training p
 
 
 Well, my research definitely wasn't for nothing because these changes really did improve the quality of my outputs!
-Most importantly, it seems like my model has effectively internalised the semantic boundaries established by my `StucturedTokenizer()` class. This is supported by the training loss values dropping from 4.75 to 0.73, which indicates strong pattern learning! I still didn't want to let myself get too excited because the outputs were still incoherent gibberish, but I figured this was because my dataset was really small (I was only experimenting around with this approach at this stage), and my code had only extracted 41 individual characters for dialogue content during training, which is pretty constrained!
+Most importantly, it seems like my model has effectively internalised the semantic boundaries established by my `StructuredTokenizer()` class. This is supported by the training loss values dropping from 4.75 to 0.73, which indicates strong pattern learning! I didn't want to let myself get too excited because the outputs were still incoherent gibberish, but I figured this was because my dataset was really small (I was only experimenting around with this approach at this stage), and my code had only extracted 41 individual characters for dialogue content during training, which is pretty constrained!
 
 <p align="center">
   <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/cede9240-8942-4920-b69e-f0e123941062 width="300">
 </p>
 
+### Phase 3 — Expanding Datasets
+
+My nexts steps seemed pretty intuitive — include the rest of the dialogue excerpts from the Oblivion wiki instead of just the general-purpose responses in order to expand the scope of my dataset. This took a bit of time to restructure by hand but the results were well worth it! My new dataset expanded the range of my outputs from 11,587 to 31,368 characters, which is nearly a 3x increase, and the amount of training tokens went from 6,172 to 15,958. Luckily these new outputs still beautifully demonstrated that same structural understanding from my tokenization approach during the last run.
+
+![output_3](https://git.arts.ac.uk/22045633/ml-submission/assets/956/e883ec9e-e387-42ce-8a7c-7e0d4080dc12)
 
 
