@@ -7,14 +7,12 @@ https://git.arts.ac.uk/22045633/ml-submission/assets/956/c740114f-b46f-4c14-9f65
 
 The results, whilst being a garbled mess, were still very interesting! The model did essentially 'learn' _something_ over the course of its training epochs, at least to some degree — the training loss value started at 4.3 and steadily decreased to around 0.84. 
 
-<img src="https://git.arts.ac.uk/22045633/ml-submission/assets/956/41671069-d82a-4128-9b24-fe3a8ce1c032" width=500>
 
-
-<img src="https://git.arts.ac.uk/22045633/ml-submission/assets/956/1f777e63-3a41-42eb-97f6-3246decb454e" width=500>
+![output_1](https://git.arts.ac.uk/22045633/ml-submission/assets/956/84f18f5e-205e-4c96-88e2-499d2a691410)
 
 
 
-I think the most promising takeaway from this initial experiment reveals itself in the linguistic patterns of the Imperial Guard character — although completely incoherent, its underlying structure does _feel_ different and more methodical to other character profiles, e.g., the babbling produced by the more inquisitive Mage dialogue. I can't explain it but it does!
+I think the most promising takeaway from this initial experiment reveals itself in the linguistic patterns of the Imperial Guard character — although completely incoherent, its underlying structure does _feel_ different and more methodical to other character profiles, e.g., the babbling produced by the more inquisitive Mage dialogue. I can't explain it but it does! I also found it interesting how my model seemed to interpret these preliminary distinctions in speech patterns based on very little training data.
 
-Similarly, I found it interesting how my model seemed to interpret these preliminary distinctions in speech patterns based on very little training data.
-
+However, these results confirmed a few suspicions I had in the back of my mind about this current approach, even with its
+limited amount of data. These outputs clearly show a lack of understanding that "Class:" and "Dialogue:" represent different types of information that should be processed accordingly. Instead, my current model is treating these entire training sequences as a continuous stream of text to predict. I think when it comes across certain characters who have a bit more training data on them (such as the Imperial Guards), it learns _some_ statistical patterns about their speech, but it doesn't develop a deeper understanding that class designations should fundamentally influence how the dialogue portion gets generated.
