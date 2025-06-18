@@ -28,3 +28,7 @@ that this is a common problem and implementing clear and consistent formatting r
   <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/8bcfc935-4edc-4dff-8beb-bb4d541aead5 width="600">
 </p>
 
+
+This structure maintains much clearer boundaries between these different types of information and provides some context
+for each conversation, which will become more important later when I expand the dataset and add all sorts of dialogue from all over the game.
+
