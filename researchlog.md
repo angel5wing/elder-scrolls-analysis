@@ -24,3 +24,7 @@ other natural language processing models organise different types of data and th
 that this is a common problem and implementing clear and consistent formatting rules (especially to datasets you're curating yourself) can dramatically improve your outputs, so I restructured my data to look like this!
 
 
+<p align="center">
+  <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/8bcfc935-4edc-4dff-8beb-bb4d541aead5 width="600">
+</p>
+
