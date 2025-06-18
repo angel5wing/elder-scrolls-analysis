@@ -52,7 +52,7 @@ Most importantly, it seems like my model has effectively internalised the semant
   <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/cede9240-8942-4920-b69e-f0e123941062 width="300">
 </p>
 
-### Phase 3 — Expanding Datasets
+### Phase 3 — Expanded Datasets
 
 My nexts steps seemed pretty intuitive — include the rest of the dialogue excerpts from the Oblivion wiki instead of just the general-purpose responses in order to expand the scope of my dataset. This took a bit of time to restructure by hand but the results were well worth it! My new dataset expanded the range of my outputs from 11,587 to 31,368 characters, which is nearly a 3x increase, and the amount of training tokens went from 6,172 to 15,958. Luckily these new outputs still beautifully demonstrated that same structural understanding from my tokenization approach during the last run.
 
