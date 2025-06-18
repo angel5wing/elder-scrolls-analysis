@@ -1,7 +1,7 @@
 ## Research Log
 ### Phase 1 — Adapting Existing Infrastructures
 My development process began by adapting the nanoGPT exercises from Week Five and reformatting the code to work with character-specific dialogue data instead of raw Shakespeare text. I found [lots of resources online](https://en.uesp.net/wiki/Oblivion:Generic_Dialogue) for creating my own 'dataset' using real exercepts from Oblivion's Radiant AI dialogue system. At this point, I didn't know what I was getting myself into, and I just wanted to try reformatting these small dialogue samples as training sequences to feed into the same nanoGPT model from our homework exercises. I kept things
-very simple and only included two bits of data pertaining to the class of the character speaking as well as their accompanying dialogue.
+very simple and only included two bits of data pertaining to the **class** of the **character speaking** as well as their accompanying **dialogue**.
 
 <p align="center">
   <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/013cff4d-83d2-44f2-ae93-80448306e2fd width="600">
@@ -30,5 +30,7 @@ that this is a common problem and implementing clear and consistent formatting r
 
 
 This structure maintains much clearer boundaries between these different types of information and provides some context
-for each conversation, which will become more important later when I expand the dataset and add all sorts of dialogue from all over the game.
+for each conversation, which will become more important later when I expand the dataset and add all sorts of dialogue from all over the game. It works by using special brackets and explicit markers to create **token boundaries** — these help the model understand when it's processing identity information versus when it's generating dialogue. 
+
+My next step involved slightly editing my existing training pipeline (adapted from our Week 5 exercises) as I needed to ensure my model would learn to treat these special tokens like `[CHARACTER:]` and `[DIALOGUE START]` as meaningful boundaries rather than just random character sequences.
 
