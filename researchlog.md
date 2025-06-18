@@ -41,7 +41,7 @@ specific words (e.g., `[CHARACTER:]`, `[DIALOGUE START]`, `[DIALOGUE END]` as st
 as atomic units. I figured this would be an overall improvement to my training pipeline because it would treat `[CHARACTER:]` as a single semantic unit that (should) activate specific behavioural patterns, rather than learning statistical relationships between individual characters.
 
 <p align="center">
-  <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/301f2d74-2c9d-4d18-9a86-9cfda7646506) width="600">
+  <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/301f2d74-2c9d-4d18-9a86-9cfda7646506) width="700">
 </p>
 
 
