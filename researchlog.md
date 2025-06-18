@@ -1,5 +1,6 @@
 ## Research Log
 ### Phase 1.1 — Adapting Existing Infrastructure
+
 My development process began by adapting the nanoGPT exercises from Week Five and reformatting the code to work with character-specific dialogue data instead of raw Shakespeare text. I found [lots of resources online](https://en.uesp.net/wiki/Oblivion:Generic_Dialogue) for creating my own 'dataset' using real exercepts from Oblivion's Radiant AI dialogue system. At this point, I didn't know what I was getting myself into, and I just wanted to try reformatting these small dialogue samples as training sequences to feed into the same nanoGPT model from our homework exercises. I kept things
 very simple and only included two bits of data pertaining to the **class** of the **character speaking** as well as their accompanying **dialogue**.
 
@@ -18,6 +19,8 @@ I think the most promising takeaway from this initial experiment reveals itself 
 
 However, these results confirmed a few suspicions I had in the back of my mind about this current approach, even with its
 limited amount of data. These outputs clearly show a lack of understanding that `"Class:"` and `"Dialogue:"` represent different types of information that should be processed accordingly. Instead, my current model is treating these entire training sequences as a continuous stream of text to predict. I think when it comes across certain characters who have a bit more training data on them (such as the Imperial Guards), it learns _some_ statistical patterns about their speech, but it doesn't develop a deeper understanding that class designations should fundamentally influence how the dialogue portion gets generated.
+
+---
 
 ### Phase 1.2 — Data Structure Experimentation
 
@@ -51,6 +54,8 @@ Most importantly, it seems like my model has effectively internalised the semant
 <p align="center">
   <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/cede9240-8942-4920-b69e-f0e123941062 width="300">
 </p>
+
+---
 
 ### Phase 1.3 — Expanded Datasets
 
