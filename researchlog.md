@@ -58,4 +58,6 @@ My nexts steps seemed pretty intuitive — include the rest of the dialogue exce
 
 ![output_3](https://git.arts.ac.uk/22045633/ml-submission/assets/956/e883ec9e-e387-42ce-8a7c-7e0d4080dc12)
 
+Again, these outputs are nowhere close to perfect English, but they're recognisably language-like and seem to possess proper word boundaries, sentence structures and even some grammatically correct phrases (kinda)! Essentially this expanded dataset is helping my model generate text that feels distinctly different from random character sequences.
+
 This is the part where I started to get excited because you can already see some distinct linguistic patterns emerging... the Imperial Guard character seems to use longer, more complex sentence structures (`Brisidour, and ingon day of uas inc ycesingit illethand...`) whereas the Merchant character's sentences are much shorter and simpler (`bomnth ere othe pomore not omase...`). The vocabulary of the Mage's dialogue is also markedly different than the other characters and seems to reflect a different kind of complexity (perhaps because of proximity to scholarly/otherwordly knowledge?), e.g. `henkopomeghe ouyssochreyones...`
