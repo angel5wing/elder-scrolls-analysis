@@ -71,5 +71,4 @@ This is the part where I started to get excited because you can already see some
 
 ### Phase 2 — Transfer Learning Integration
 
-Samir was looking over my shoulder whilst I was filling out my documentation and helpfully suggested exploring pre-trained language processing models that already understand 
-English vocabulary + grammatical structures, and to fine-tune an existing model using my Oblivion dialogue excerpts instead.
+Samir was looking over my shoulder whilst I was filling out my documentation and helpfully suggested exploring pre-trained language processing models that already understand English vocabulary + grammatical structures, and to fine-tune an existing model using my Oblivion dialogue excerpts instead. Good shout, Samir. He also helped me adapt the existing code structure for the image classification/transfer learning tasks in Week 4 to instead work with text and language as well as with my custom Oblivion dialogue dataset after I kept receiving SSL certificate errors that I didn't understand. He mentioned that GPT-2's parameter size was way too big for my dataset and that's why my complex hybrid tokenization system was sort of confusing/disrupting the 'learning' process for this new approach.
