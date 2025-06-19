@@ -66,3 +66,10 @@ My nexts steps seemed pretty intuitive — include the rest of the dialogue exce
 Again, these outputs are nowhere close to perfect English, but they're recognisably language-like and seem to possess proper word boundaries, sentence structures and even some grammatically correct phrases (kinda)! Essentially this expanded dataset is helping my model generate text that feels distinctly different from random character sequences.
 
 This is the part where I started to get excited because you can already see some distinct linguistic patterns emerging... the Imperial Guard character seems to use longer, more complex sentence structures (`Brisidour, and ingon day of uas inc ycesingit illethand...`) whereas the Merchant character's sentences are much shorter and simpler (`bomnth ere othe pomore not omase...`). The vocabulary of the Mage's dialogue is also markedly different than the other characters and seems to reflect a different kind of complexity (perhaps because of proximity to scholarly/otherwordly knowledge?), e.g. `henkopomeghe ouyssochreyones...`
+
+---
+
+### Phase 2 — Transfer Learning Integration
+
+Samir was looking over my shoulder whilst I was filling out my documentation and helpfully suggested exploring pre-trained language processing models that already understand 
+English vocabulary + grammatical structures, and to fine-tune an existing model using my Oblivion dialogue excerpts instead.
