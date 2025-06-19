@@ -1,3 +1,1 @@
-# critical coding 3 - final submission
-
-hi ! welcome to my repo for the critical coding 3 final submission !
+### Architectures of the Uncanny: A Comparative Analysis of Sequence Models in NPC Dialogue Generation
