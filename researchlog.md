@@ -25,8 +25,7 @@ limited amount of data. These outputs clearly show a lack of understanding that 
 ### Phase 1.2 — Data Structure Experimentation
 
 I started thinking a bit deeper about my current data structure and began to research how Transformer architectures and
-other natural language processing models organise different types of data and their relationships. Essentially I learned
-that this is a common problem and implementing clear and consistent formatting rules (especially to datasets you're curating yourself) can dramatically improve your outputs, so I restructured my data to look like this!
+other natural language processing models organize different types of data and their relationships. Essentially I learned that this is a common problem and implementing clear and consistent formatting rules (especially to datasets you're curating yourself) can dramatically improve your outputs, so I restructured my data to look like this!
 
 
 <p align="center">
@@ -49,7 +48,7 @@ My next step involved slightly editing my existing training pipeline (adapted fr
 
 
 Well, my research definitely wasn't for nothing because these changes really did improve the quality of my outputs!
-Most importantly, it seems like my model has effectively internalised the semantic boundaries established by my `StructuredTokenizer()` class. This is supported by the training loss values dropping from 4.75 to 0.73, which indicates strong pattern learning! I didn't want to let myself get too excited because the outputs were still incoherent gibberish, but I figured this was because my dataset was really small (I was only experimenting around with this approach at this stage), and my code had only extracted 41 individual characters for dialogue content during training, which is pretty constrained!
+Most importantly, it seems like my model has effectively internalized the semantic boundaries established by my `StructuredTokenizer()` class. This is supported by the training loss values dropping from 4.75 to 0.73, which indicates strong pattern learning! I didn't want to let myself get too excited because the outputs were still incoherent gibberish, but I figured this was because my dataset was really small (I was only experimenting around with this approach at this stage), and my code had only extracted 41 individual characters for dialogue content during training, which is pretty constrained!
 
 <p align="center">
   <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/cede9240-8942-4920-b69e-f0e123941062 width="300">
@@ -63,7 +62,7 @@ My nexts steps seemed pretty intuitive — include the rest of the dialogue exce
 
 ![output_3](https://git.arts.ac.uk/22045633/ml-submission/assets/956/e883ec9e-e387-42ce-8a7c-7e0d4080dc12)
 
-Again, these outputs are nowhere close to perfect English, but they're recognisably language-like and seem to possess proper word boundaries, sentence structures and even some grammatically correct phrases (kinda)! Essentially this expanded dataset is helping my model generate text that feels distinctly different from random character sequences.
+Again, these outputs are nowhere close to perfect English, but they're recognizably language-like and seem to possess proper word boundaries, sentence structures and even some grammatically correct phrases (kinda)! Essentially this expanded dataset is helping my model generate text that feels distinctly different from random character sequences.
 
 This is the part where I started to get excited because you can already see some distinct linguistic patterns emerging... the Imperial Guard character seems to use longer, more complex sentence structures (`Brisidour, and ingon day of uas inc ycesingit illethand...`) whereas the Merchant character's sentences are much shorter and simpler (`bomnth ere othe pomore not omase...`). The vocabulary of the Mage's dialogue is also markedly different than the other characters and seems to reflect a different kind of complexity (perhaps because of proximity to scholarly/otherwordly knowledge?), e.g. `henkopomeghe ouyssochreyones...`
 
@@ -71,4 +70,10 @@ This is the part where I started to get excited because you can already see some
 
 ### Phase 2 — Transfer Learning Integration
 
-Samir was looking over my shoulder whilst I was filling out my documentation and helpfully suggested exploring pre-trained language processing models that already understand English vocabulary + grammatical structures, and to fine-tune an existing model using my Oblivion dialogue excerpts instead. Good shout, Samir. He also helped me adapt the existing code structure for the image classification/transfer learning tasks in Week 4 to instead work with text and language as well as with my custom Oblivion dialogue dataset after I kept receiving SSL certificate errors that I didn't understand. He mentioned that GPT-2's parameter size was way too big for my dataset and that's why my complex hybrid tokenization system was sort of confusing/disrupting the 'learning' process for this new approach.
+Samir was looking over my shoulder whilst I was filling out my documentation and helpfully suggested exploring pre-trained language processing models that already understand English vocabulary + grammatical structures, and fine-tuning an existing model like GPT-2 using my Oblivion dialogue excerpts instead of training from scratch. He also helped me adapt the existing code structure for the image classification/transfer learning tasks in Week 4 to instead work with text and language as well as with my custom Oblivion dialogue dataset after I kept receiving SSL certificate errors when attempting to download pre-trained weights. He mentioned that GPT-2's parameter size (124M+) was way too big for my dataset (175 dialogue pairs, ~4,300 tokens) and that's why my complex hybrid tokenization system was interfering with the model's ability to learn meaningful dialogue patterns. We tried simplifying from my custom structural tokens `[CHARACTER: X][DIALOGUE START]` to plain text format, e.g. `"Character: dialogue"` so the model would learn to generate natural dialogue content rather than memorizing and repeating my structural formatting tokens.
+
+<p align="center">
+  <img src=https://git.arts.ac.uk/22045633/ml-submission/assets/956/e721a72a-6564-46ee-8556-26dbd57995c0 width="600">
+</p>
+
+Whilst these outputs might seem...underwhelming at first, they're actually pretty insightful for the purposes of my research! This simplified approach led to a much more stable training process, with clear loss reduction (10.9 → 6.1), thus providing a working baseline for my architectural comparisons as well as evidence that my simplified Transformer model is internalising _something_ from my dialogue dataset. I know the outputs are still terribly fragmented but I think this information is insightful and reveals how attention mechanisms struggle to generate character-specific dialogue with limited data, and I became excited for the next phase of my research to see how other architecures would attempt the same task.
