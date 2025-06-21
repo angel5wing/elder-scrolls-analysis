@@ -27,4 +27,6 @@ week 5 - nanoGPT/sequence modelling
 
 ### References
 
-- Toderici, G., Vincent, D., Johnston, N., Jin Hwang, S., Minnen, D., Shor, J. and Covell, M., 2017. Full resolution image compression with recurrent neural networks. In _Proceedings of the IEEE conference on Computer Vision and Pattern Recognition_ (pp. 5306-5314).
+- Mori, M., MacDorman, K. and Kageki, N. (2012) ‘The uncanny valley’, _IEEE Robotics & Automation Magazine_, 19(2), pp. 98–100.
+- Toderici, G., Vincent, D., Johnston, N., Hwang, S.J., Minnen, D., Shor, J. and Covell, M. (2017) ‘Full resolution image compression with recurrent neural networks’, *Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)*, pp. 5306–5314.
+- 
