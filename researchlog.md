@@ -95,3 +95,7 @@ I wasn't really sure _what_ to make of these results at first...my GRU model sho
 ### Phase 3.1 — GRU Optimization
 
 My next phase involved researching some potential architectural improvements in order to address these nonsensical outputs. I stumbled upon this wonderful website called PapersWithCode which ended up becoming a valuable machine learning research tool for this part of the process, specifically this paper filed under [Residual Gru](https://arxiv.org/abs/1608.05148v2) which incorporates the concept of residual connections within ResNets in order to improve training stability for GRU architectures. Essentially residual connections are weaved between neural networks layers in order to preserve certain bits of information from the input data as they make their way through the network during training. This paper was focused more on image compression tasks, but I wanted to see if this approach could be used with language processing as I was hoping and praying the functionality would be the same and this approach would help my GRU model maintain character consistency across longer sequences.
+
+![gru_2](https://git.arts.ac.uk/22045633/ml-submission/assets/956/d49f6bfd-2fa2-4725-9b44-d17255a9ed10)
+
+
