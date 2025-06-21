@@ -14,3 +14,5 @@ the unsettling experience of interacting with artificial minds that feel simulta
 ### Helpful Labs
 
 ### References
+
+- Toderici, G., Vincent, D., Johnston, N., Jin Hwang, S., Minnen, D., Shor, J. and Covell, M., 2017. Full resolution image compression with recurrent neural networks. In _Proceedings of the IEEE conference on Computer Vision and Pattern Recognition_ (pp. 5306-5314).
