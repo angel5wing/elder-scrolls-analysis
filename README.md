@@ -27,7 +27,10 @@ week 5 - nanoGPT/sequence modelling
 
 ### References
 
+- Lankoski, P. and Björk, S. (2007). Gameplay Design Patterns for Believable Non-Player Characters. _Digital Games Research Association Conference_, 4.
+- Pickett, G., Khosmood, F. and Fowler, A. (2021). Automated Generation of Conversational Non Player Characters. _Proceedings of the AAAI Conference on Artificial Intelligence and Interactive Digital Entertainment_, 11(4), pp.92–98.
+- Tanenbaum, J. and Bizzocchi, J. (2009). Close Reading Oblivion: Character Believability and Intelligent Personalization in Games. _Loading_..., 3(4).
 - Mori, M., MacDorman, K. and Kageki, N. (2012) ‘The uncanny valley’, _IEEE Robotics & Automation Magazine_, 19(2), pp. 98–100.
 - Swastik, R. (2025) ‘Breaking Language into Tokens: How Transformers Process Information?’, Hugging Face Blog, 3 May. Available at: https://huggingface.co/blog/royswastik/transformer-tokenization-vocabulary-creation
-- Toderici, G., Vincent, D., Johnston, N., Hwang, S.J., Minnen, D., Shor, J. and Covell, M. (2017) ‘Full resolution image compression with recurrent neural networks’, *Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)*, pp. 5306–5314.
+- Toderici, G., Vincent, D., Johnston, N., Hwang, S.J., Minnen, D., Shor, J. and Covell, M. (2017) ‘Full resolution image compression with recurrent neural networks’, _Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)_, pp. 5306–5314.
 - 
