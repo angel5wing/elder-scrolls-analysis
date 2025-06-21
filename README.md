@@ -21,9 +21,9 @@ With this project, I yearned to return to this unsettling, in-between space — 
 
 ### Helpful Labs
 
-week 3 - text classification?
-week 4 - transfer learning
-week 5 - nanoGPT/sequence modelling
+Week 4 — The transfer learning principles we explored in these exercises (using pre-trained models + their foundation of learned features that can be adapted to new tasks) helped me refine my model using GPT-2's pre-trained tokenizer and vocabulary, this allowed my model to focus more on learning character personalities rather than struggling with basic language comprehension
+
+Week 5 — Provided the foundational training pipeline and character-level tokenization approach that I adapted for structured dialogue generation, also taught me how transformer models learn sequential patterns through attention mechanisms
 
 ### References
 
