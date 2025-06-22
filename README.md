@@ -13,6 +13,8 @@ There’s something undeniably uncanny about the way _Oblivion_’s Radiant AI s
 
 With this project, I yearned to return to this unsettling, in-between space — where NPCs once felt _honestly_ artificial. To me, the obvious artificiality behind every NPC interaction in _Oblivion_ somehow makes them feel more authentic than the flawless AI characters of today. You get a real sense of the human developers at work behind every awkward conversation and their repetitive daily schedules. Through their Radiant AI system, these developers were just trying to create a world that felt more dynamic and alive, and to me, all of the technical glitches and strange conversations and pointless meanderings that came with its implementation are what made the game feel so real.
 
+### Critical Reflection 
+
 ### Results + Evaluation
 
 What a wild ride this project has taken me on! Although I unfortunately ended up wasting a lot of time trying to optimize the performance of my models to the best of my ability instead of the datasets I was using to train them, this development process has still provided me with a lot of valuable insight about how different computational architectures fundamentally shape artificial personality creation and expression. 
@@ -31,8 +33,6 @@ I trained a very simple GRU model on the same dataset of dialogue excerpts, and 
 how RNNs structurally constrain personality creation as a result of their sequential processing limitations. Essentially, as information was moving through the GRU's hidden states, those crucial structural tokens I'd established at the beginning of each sequence became increasingly compressed and diluted as they made their way through the network. This wasn't necessarily a failure of the model, it actually demonstrates (rather helpfully) how memory compression affects identity consistency in character-specific dialogue generation.
 
 My attempt to optimise the GRU model via parameter-tuning produced the most insightful outputs for the purposes of my research. The 'conservative' parameters produced thoughtless personalities that essentially generated nothing, whilst adjusting the model's `temperature` and `top-k` values to be more 'creative' generated completely incoherent semantic combinations. The process of tweaking and configuring these parameter setting taught me how artificial personalities aren't created sheerly through learned patterns + training data, they emerge by statistically balancing chaos and control directly within the model's decision-making architecture. Each parameter configuration was essentially creating a different psychological profile, with statistical control mechanisms acting as personality modulators. I think this is the most valuable result of my research — I learned that different architectures don't just process information differently, they can actually create fundamentally different expressions of consciousness. My Transformer models generated more consistent personality profiles via sustained attention to identity context, whilst my GRU models failed to create these consistent senses of personality because of the way information travels and becomes compressed by their hidden states.
-
-### Critical Reflection 
 
 ### Ideas for Future Iterations
 
