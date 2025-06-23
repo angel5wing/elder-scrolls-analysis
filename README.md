@@ -56,6 +56,8 @@ Swastik, R. (2025) ‘Breaking Language into Tokens: How Transformers Process In
 
 Olah, C. (2015). Understanding LSTM Networks. [online] Colah’s Blog. Available at: https://colah.github.io/posts/2015-08-Understanding-LSTMs/.
 
+Dobilas, S. (2022). GRU Recurrent Neural Networks - A Smart Way to Predict Sequences in Python | Towards Data Science. [online] Towards Data Science. Available at: https://towardsdatascience.com/gru-recurrent-neural-networks-a-smart-way-to-predict-sequences-in-python-80864e4fe9f6/.
+
 Toderici, G., Vincent, D., Johnston, N., Hwang, S.J., Minnen, D., Shor, J. and Covell, M. (2017) ‘Full resolution image compression with recurrent neural networks’, _Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)_, pp. 5306–5314.
 
 The wonderful brain of Samir Rajesh
