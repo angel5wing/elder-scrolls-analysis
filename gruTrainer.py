@@ -353,4 +353,4 @@ if __name__ == "__main__":
         
         print("\n=== training complete ===")
     else:
-        print("training failed, check data file paths")
+        print("training failed, check data file path")
