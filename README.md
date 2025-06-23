@@ -38,9 +38,9 @@ My attempt to optimise the GRU model via parameter-tuning produced the most insi
 
 ### Helpful Labs
 
-**Week 4** — The transfer learning principles we explored in these exercises (using pre-trained models + learned features that can be adapted to new tasks) helped me refine my model using GPT-2's pre-trained tokenizer, this allowed my model to focus more on learning character personalities rather than struggling with basic language comprehension
+**[Week 4](https://git.arts.ac.uk/22045633/criticalcodebook3/blob/f987f88917e3081a8354925865d66ff85b2a626a/week-4/02_transfer_learning.ipynb)** — The transfer learning principles we explored in these exercises (using pre-trained models + learned features that can be adapted to new tasks) helped me refine my model using GPT-2's pre-trained tokenizer, this allowed my model to focus more on learning character personalities rather than struggling with basic language comprehension
 
-**Week 5** — Provided the foundational training pipeline and character-level tokenization approach that I adapted for structured dialogue generation, also taught me how transformer models learn sequential patterns through attention mechanisms
+**[Week 5](https://git.arts.ac.uk/22045633/criticalcodebook3/blob/f987f88917e3081a8354925865d66ff85b2a626a/week-5/01-train-nanoGPT.ipynb)** — Provided the foundational training pipeline and character-level tokenization approach that I adapted for structured dialogue generation, also taught me how transformer models learn sequential patterns through attention mechanisms
 
 ### References
 
