@@ -54,6 +54,8 @@ Mori, M., MacDorman, K. and Kageki, N. (2012) ‘The uncanny valley’, _IEEE Ro
 
 Swastik, R. (2025) ‘Breaking Language into Tokens: How Transformers Process Information?’, Hugging Face Blog, 3 May. Available at: https://huggingface.co/blog/royswastik/transformer-tokenization-vocabulary-creation
 
+Olah, C. (2015). Understanding LSTM Networks. [online] Colah’s Blog. Available at: https://colah.github.io/posts/2015-08-Understanding-LSTMs/.
+
 Toderici, G., Vincent, D., Johnston, N., Hwang, S.J., Minnen, D., Shor, J. and Covell, M. (2017) ‘Full resolution image compression with recurrent neural networks’, _Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)_, pp. 5306–5314.
 
 The wonderful brain of Samir Rajesh
