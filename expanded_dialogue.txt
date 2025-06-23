@@ -1,0 +1,1055 @@
+[CHARACTER: Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+We're all talking about the emperor's murder. We have no emperor. And no heir. That's never happened before. I suppose we should all be worried.
+[DIALOGUE END]
+
+[CHARACTER: Lower-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Have you ever met anyone who got rich betting on the Arena? Didn't think so.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Arena's faked. You think those guys are getting killed? Really? It's just berry syrup and ham-acting.
+[DIALOGUE END]
+
+[CHARACTER: Disillusioned Intellectual]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Council runs the Arena to amuse the masses, and it pays for itself, with all the fools who lose their shirts gambling.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Is there anywhere in Tamriel you can avoid rats? Disease spreading little nuisances.
+[DIALOGUE END]
+
+[CHARACTER: Priest of Arkay]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Wayshrines of Arkay confer blessings of Health on those who've pleased the Nine by righteous acts.
+[DIALOGUE END]
+
+[CHARACTER: Cartographer]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Imperial City is densely urbanized, with a few large parks and waterside dock areas.
+[DIALOGUE END]
+
+[CHARACTER: Adventurer]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+There's islands in Niben Bay no one has visited in a hundred years. No telling what you'll find.
+[DIALOGUE END]
+
+[CHARACTER: Fighter]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I understand the Fighters Guild is hiring new members. Not bad work for some folks.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+They say that when you murder someone, the Dark Brotherhood comes to you in your sleep. It's how they recruit new members.
+[DIALOGUE END]
+
+[CHARACTER: Fisherman]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I might swim more if it weren't for the slaughterfish. Sharp teeth, and some carry disease.
+[DIALOGUE END]
+
+[CHARACTER: Fighters Guild]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Best way to take out a skeleton is with a big weapon. Forget spells. Just smack them and watch the bones fly!
+[DIALOGUE END]
+
+[CHARACTER: Skeptic]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I don't even know what a will-o-the-wisp is, much less how to kill one. I think they're just swamp gas, myself.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I don't like to think about zombies. Missing arms, legs, heads. They smell awful, and they're hard to kill.
+[DIALOGUE END]
+
+[CHARACTER: Alchemist]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+You can find Cairn Bolete growing in caves. They're said to mark the place someone has died.
+[DIALOGUE END]
+
+[CHARACTER: Scout]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+If you're on a road, you can usually outrun anything. If you're in good shape, and not wearing a tin suit.
+[DIALOGUE END]
+
+[CHARACTER: Paladin]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Those who live by the Commands of the Nine receive Blessings of Strength when they visit Wayshrines of Tiber Septim.
+[DIALOGUE END]
+
+[CHARACTER: Battlemage]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Those famous for good deeds may receive Blessings of Intelligence and Magicka when they visit Wayshrines of Julianos.
+[DIALOGUE END]
+
+[CHARACTER: Bard]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+If you've been good, Wayshrines of Dibella may bless your Personality.
+[DIALOGUE END]
+
+[CHARACTER: Ranger]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Virtuous visitors to Wayshrines of Kynareth may receive blessings of Agility.
+[DIALOGUE END]
+
+[CHARACTER: Crusader]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Please the Nine with good works, and visit Wayshrines of Stendarr for Blessings of Endurance.
+[DIALOGUE END]
+
+[CHARACTER: Wanderer]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+You've seen wayshrines in the wilderness? Those who've pleased the Nine may receive Blessings of Willpower at the Wayshrines of Mara.
+[DIALOGUE END]
+
+[CHARACTER: Merchant]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+When you visit a Wayshrine of Zenithar, and you've lived a good life by the Nine, you may receive a Blessing of Luck.
+[DIALOGUE END]
+
+[CHARACTER: Cleric]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+If you've done good deeds, the Nine will bless you and cure diseases when you visit their wayshrines.
+[DIALOGUE END]
+
+[CHARACTER: Pilgrim]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Ancient Wayshrines of the Nine are scattered through the wilderness. The righteous who pray there receive powerful divine blessings.
+[DIALOGUE END]
+
+[CHARACTER: Priest]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Wayshrines of the Nine in the wilderness confer blessings on the righteous and faithful.
+[DIALOGUE END]
+
+[CHARACTER: Imperial Guard]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The legions patrol the roads, and they've always been sufficient. I can't imagine we'll ever be at war with the provinces... not in my lifetime.
+[DIALOGUE END]
+
+[CHARACTER: Mage]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Mages Guild runs more or less like it always did, but we lost quite a few members when the practice of Necromancy was banned.
+[DIALOGUE END]
+
+[CHARACTER: Guild Enforcer]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Not only has Necromancy been banned in the Mages Guild, but the Guild won't deal with anyone who openly uses it.
+[DIALOGUE END]
+
+[CHARACTER: Council Mage]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Half of the Council of Mages resigned when Traven took over the position of Arch-Mage.
+[DIALOGUE END]
+
+[CHARACTER: Journeyman Mage]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Things in the guild have been different since Traven was named Arch-Mage. They're more structured, but everyone seems tense.
+[DIALOGUE END]
+
+[CHARACTER: Rogue Mage]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Mages Guild has made more than a few enemies since Necromancy was banned.
+[DIALOGUE END]
+
+[CHARACTER: Scholar]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I don't know what Arch-Mage Traven has against Necromancy, but the first thing he did after taking over the Mages Guild was to ban its practice.
+[DIALOGUE END]
+
+[CHARACTER: Traditionalist Mage]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Arch-Mage Traven is the first to take such a hard stance on Necromancy. It upset more than a few people.
+[DIALOGUE END]
+
+[CHARACTER: Conspiracy Theorist]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Some say that Traven is misusing the power of the Arch-Mage's position to further his personal agendas.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Gray Fox sounds like a dangerous thief.
+[DIALOGUE END]
+
+[CHARACTER: Townsperson]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I think we're all in for some hard times. The death of Uriel Septim and his heirs changes everything.
+[DIALOGUE END]
+
+[CHARACTER: Imperial Loyalist]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Emperor and his three sons, dead, right under the noses of the Imperial Guard. It's a disgrace.
+[DIALOGUE END]
+
+[CHARACTER: Commoner]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+My favorite town? Anvil. Lovely old stone buildings, and the harbor at sunset is beautiful.
+[DIALOGUE END]
+
+[CHARACTER: Bruma Local]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+No one wants to live in the Jerall Mountains. Well, maybe in Bruma, but they're like Nords. They don't feel the cold.
+[DIALOGUE END]
+
+[CHARACTER: Nibenese Noble]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The people of Nibenay consider themselves to be more civilized and sophisticated than Colovians.
+[DIALOGUE END]
+
+[CHARACTER: Nibenese Scholar]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I'm not saying Colovians are dumb. They're just hard-headed.
+[DIALOGUE END]
+
+[CHARACTER: Colovian]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Colovians are proud of their reputation for being independent, rough, and rebellious.
+[DIALOGUE END]
+
+[CHARACTER: Proud Colovian]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+In the west, in Old Colovia, that's where men are men. That's the Gold Coast, West Weald, and Colovian Highlands.
+[DIALOGUE END]
+
+[CHARACTER: Explorer]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+It's still pretty wild east of the Niben. Few people, except for bandits, but at least it hasn't been picked clean by treasure-hunters.
+[DIALOGUE END]
+
+[CHARACTER: Hunter]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Blackwood isn't so bad, once you get used to the flies. And being lost all the time. And the zombies and will-o-the-wisps.
+[DIALOGUE END]
+
+[CHARACTER: Fugitive]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Nobody goes into the mountains but hunters and thieves on the lam. Food and shelter is hard to come by.
+[DIALOGUE END]
+
+[CHARACTER: Farmer]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Heartlands and Nibenean Valley are the agricultural breadbaskets of Cyrodiil.
+[DIALOGUE END]
+
+[CHARACTER: Geographer]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Nibenay is bordered on north and east by rugged mountains and to the south by marshes and rainforest.
+[DIALOGUE END]
+
+[CHARACTER: Ranger]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The lowlands of the Great Forest rise to the upland plateau of the Colovian West.
+[DIALOGUE END]
+
+[CHARACTER: Cartographer]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Colovian Highlands are barren wastelands along the border with Hammerfell.
+[DIALOGUE END]
+
+[CHARACTER: Merchant]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Colovian Highlands? Near the Hammerfell border? No one lives there. That's barren wastelands.
+[DIALOGUE END]
+
+[CHARACTER: Hunter]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+On Cyrodiil's northern border is the sparsely populated mountainous wilderness called the Valus Mountains.
+[DIALOGUE END]
+
+[CHARACTER: Scholar]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+High mountain ranges rise to the borders in the north and east, and marshes and rainforests extend to the southeast borders.
+[DIALOGUE END]
+
+[CHARACTER: Imperial Strategist]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+It's our natural barriers that keep us safe, mostly. Mountain borders north and east, open sea to the west, and bogs and rainforest to south.
+[DIALOGUE END]
+
+[CHARACTER: Historian]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Western Cyrodiil is called 'Colovia,' and includes the Gold Coast, West Weald, and Colovian Highlands regions.
+[DIALOGUE END]
+
+[CHARACTER: Bureaucrat]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+What can be said about taxes? They're high, but we must pay. At least they are administered efficiently, and the shrinkage is within decent limits.
+[DIALOGUE END]
+
+[CHARACTER: Hostile NPC]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I don't like you and don't want to talk to you.
+[DIALOGUE END]
+
+[CHARACTER: Farmer]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Great Forest was cleared for agriculture around Lake Rumare, but it's mostly wilderness outside of that.
+[DIALOGUE END]
+
+[CHARACTER: Resident]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The lands surrounding Lake Rumare are studded with small settlements, farms, and woodland game reserves.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+It is pleasant, and a bit melancholy, to walk among the graves in Green Emperor Way and contemplate the dead who precede us.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I admit to sharing the common enthusiasm for the Arena. It is barbaric, but the stakes of life or death make the drama irresistibly compelling.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+They say Alinor on Summerset Isle is more beautiful. I’ve never been. For the present, I must count the Imperial City the most glorious in Tamriel.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Legion duty here in Cyrodiil is usually a dull affair. In the East, though, things are a bit more challenging, and one can make a name for oneself.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The legions patrol the roads, and they’ve always been sufficient. I can’t imagine we’ll ever be at war with the provinces...not in my lifetime.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I’ve not always been happy with the standards of conduct in the Mages Guild, but Hannibal Traven’s reforms are quite encouraging.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I’m not sure the Dark Brotherhood is any more serious a problem than beggary and petty thievery. And it’s certainly a discreet and secret problem.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The people have a simple faith in the Nine, and the clerics do their part to heal and comfort them in adversity.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I’ve sometimes thought I’d like to make a pilgrimage to the wayshrines, but my duties prevent me from such extensive and dangerous travel.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The doomstones are a mystery. Are they traces of the Mythic Times? Or creations of ancient beastfolk or lost races of mer or men?
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I have not read the works of Mrs. Ottus. I’m told some find her guide books useful, though she apparently has strong opinions on some matters.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+What can be said about taxes? They’re high, but we must pay. At least they are administered efficiently, and the shrinkage is within decent limits.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+It’s curious. Skingrad’s people scarcely ever set eyes on the Count, but he’s apparently loved and respected by all his subjects.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+The Count of Skingrad and I are not social intimates. In fact, I don’t believe Janus Hassildor has any social intimates.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+There’s been trouble with smugglers and Khajiit bandits in the Trans-Niben, but Marius Caro is taking steps to deal with the problem.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Alessia Caro visits her mother in Chorrol regularly. A dutiful daughter...and a dutiful wife, I hear.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+No wonder Narina Carvain is so cranky. If you had to live year-round in a cold, drafty, soot-stained castle like Bruma, you’d be cranky, too.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I believe the rugged climate of Bruma suits Narina Carvain. She’s tough and cold, but you always know what to expect from her.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+I’ve never heard the Countess mention her husband. I believe it is something of a sore point with Lady Millona.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Millona Umbranox, Arriana Valga, and Narina Carvain seem to rule their counties perfectly well without male assistance.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Millona Umbranox is better off without that irresponsible husband of hers. The most honorable thing he ever did was to disappear and leave her alone.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Andel Indarys is an intemperate, bibulous philanderer. And a Dark Elf. Other than that, he is perfectly suited to be a count.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+How did a Dark Elf become Count Cheydinhal? King Helseth and Barenziah have considerable influence, and Helseth and Indarys are cronies. Get it?
+[DIALOGUE END]
+
+[CHARACTER: Upper-class Citizen]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Andel Indarys may or may not have killed his wife, and it may or may not have been an accident. And I doubt we’ll ever know for sure.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Tamriel Gate Responses]
+[DIALOGUE START]
+I have heard things are bad in Vvardenfell. The Telvanni do their best to close the gates, but it is to no avail.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Tamriel Gate Responses]
+[DIALOGUE START]
+I hear all of Skyrim is under siege. The daedra lay waste to the Old Holds, and there is little to do to stop it.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Tamriel Gate Responses]
+[DIALOGUE START]
+It seems it is a dire situation throughout all of Tamriel.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Tamriel Gate Responses]
+[DIALOGUE START]
+I've heard nothing good. In Morrowind, they say the man-god Vivec has gone missing. Some believe he has been taken by the daedra.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Tamriel Gate Responses]
+[DIALOGUE START]
+Many are dead in the land of the Dunmer. Even St. Jiub, who drove the cliffracers from Vvardenfell, has fallen to the daedra hordes.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Tamriel Gate Responses]
+[DIALOGUE START]
+Nothing I'd like to talk about.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Tamriel Gate Responses]
+[DIALOGUE START]
+The news has not been good. I've heard it said that the daedra have overrun the town of Ald'ruhn. The entire town has been destroyed.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Tamriel Gate Responses]
+[DIALOGUE START]
+There are foul tidings from Skyrim. The Greybeards speak of the end of all times.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Tamriel Gate Responses]
+[DIALOGUE START]
+There is grave news from Skyrim. From Falkreath to Windhelm, the foul daedra attack the land.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Tamriel Gate Responses]
+[DIALOGUE START]
+This is most disturbing. We can only hope this madness is over soon.
+[DIALOGUE END]
+
+[CHARACTER: Beggar]
+[CONTEXT: General conversation]
+[DIALOGUE START]
+Blessings of Mystara upon ye.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Pickpocketing]
+[DIALOGUE START]
+Gasp! Why you dirty little thief! How dare you touch me!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Pickpocketing]
+[DIALOGUE START]
+Filthy pickpocket! What did you take?
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Pickpocketing]
+[DIALOGUE START]
+Pickpocket! Pickpocket! Guard your purses!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Pickpocketing]
+[DIALOGUE START]
+Keep your fingers to yourself, thief!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Stealing]
+[DIALOGUE START]
+Guards! Guards! I’m being robbed!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Stealing]
+[DIALOGUE START]
+Hey, that’s mine! Guards! Guards!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Stealing]
+[DIALOGUE START]
+Thief! You won’t get away with this!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Stealing]
+[DIALOGUE START]
+You treacherous little filcher! How dare you steal from me!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Stealing]
+[DIALOGUE START]
+Put that back, you worthless thief!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Stealing]
+[DIALOGUE START]
+Looks like we’ve got a thief in our midst!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Stealing]
+[DIALOGUE START]
+Stop! Thief!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Stealing]
+[DIALOGUE START]
+Somebody help! Come quickly! We’ve got a burglar!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Assault]
+[DIALOGUE START]
+Gasp! What’s going on?
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Assault]
+[DIALOGUE START]
+Help! Help! I’m being attacked!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Assault]
+[DIALOGUE START]
+By the Nine Divines! Assault! Assault!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Assault]
+[DIALOGUE START]
+Guards! Guards! Someone’s being attacked!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Assault]
+[DIALOGUE START]
+Can’t you settle this peacefully?
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Assault]
+[DIALOGUE START]
+By the gods, there’s a psychopath on the loose!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Murder]
+[DIALOGUE START]
+Help! Murder!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Murder]
+[DIALOGUE START]
+Someone’s been murdered!
+[DIALOGUE END]
+
+[CHARACTER: Skingrad Guard]
+[CONTEXT: Arrest]
+[DIALOGUE START]
+Stop! You've violated the law. Pay the court a fine or serve your sentence. Your stolen goods are now forfeit.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+The assassinations. What else is there to talk about? Perfectly planned and executed... the Blades perfectly useless... a complete disaster.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+People are subdued. Troubled. A crisis like this tests the people's faith.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+Everyone's saying there's trouble in Kvatch. The whole town destroyed. Only a few survivors.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+They're saying some cult murdered the Emperor and are opening the Oblivion Gates. Do you think any of it's true?
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+I heard that some cult called the Mythic Dawn is behind the Emperor's assassination.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+They say a lost son of Uriel Septim has reappeared in Bruma. Troops are flocking to his banner from all over Cyrodiil!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+Did you hear? The lost heir of Uriel Septim rallied the Guard and smashed a horde of daedra outside Bruma!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+To think that Bruma was where Martin Septim chose to reveal himself as the true heir to the throne for the first time!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+I confess, I didn't think we had a chance against the daedra. But Martin proved himself a true heir of Talos on that day.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+I wish I had witnessed the avatar of divine Akatosh myself. Imagine! Upon the very altar of the Temple of the One!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+All the bards are busy composing songs about the battle! The Fall of Dagon is my favorite so far.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+Have you heard The Fall of Dagon yet? Take heart, the mighty hero cried! He looked up at Dagon and cursed his foul name...
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+I plan to visit the Imperial City soon to pay my respects at the Temple of the One. They say the Dragon Statue is 100 feet high!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+Everyone wants to know what really happened in the Temple. What happened to Martin? Was the fiery dragon really Akatosh?
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+I'm sure the Elder Council will find some way to hold the Empire together. At least the Oblivion invasion is over!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+I heard that some of the provinces were talking about seceding from the Empire. Probably just talk though. Everything's a bit unsettled now.
+[DIALOGUE END]
+
+CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+All else is put aside to celebrate our deliverance from evil. Thanks to Akatosh and his servant Martin.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+I'm glad that the Oblivion Crisis is over, of course, but I can't help wondering... what happens to the Empire now?
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+They say that Akatosh appeared and killed Mehrunes Dagon, right in the middle of the Temple of the One! Do you believe it?
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+Thank Akatosh the Oblivion Crisis is over! Although with no Emperor and no heir, I wonder what will happen to the Empire?
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Main Quest]
+[DIALOGUE START]
+Most people consider Martin's... transformation... a religious or political event, but what interests me is its metaphysical implications.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+The Oak and Crosier is a nice place, but that Talasma seems rather stuck-up to me.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+I could be wrong, but it seems to me there's something shady going on at the Oak and Crosier.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+It's good to know we've got such a strong Fighters Guild presence here in town.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+That Modryn Oreyn has got no sense of humor. Hell of a warrior, though. No wonder he's done so well in the Fighters Guild.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+I just feel safe living here in Chorrol. I mean, we have the head of the Fighters Guild right here in town!
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+Hard to complain about living in Chorrol. We've got everything you need.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+I'm thinking of heading over to Renoit's to buy some books. There's quite a selection.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+I saw Valus Odiil at the Grey Mare again today. Hasn't been the same since his boys took off.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+Have you seen Valus Odiil recently? Spends all day in the tavern since his boys left.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+Did you hear that Dar-Ma has disappeared?
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+I had a very pleasant visit with Arriana Valga recently. The castle was very comfortable, and her new guard captain seems to be working out well.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+Francois Motierre hasn't left his house in days. Hasn't come down to the tavern, refuses to have visitors. I think the man's gone batty.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+I found some good pauldrons at the armorer.
+[DIALOGUE END]
+
+[CHARACTER: Citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+Have you seen that poor man staying in the Chapel Hall? I heard he's under some sort of curse.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+If Countess Chorrol is any example, dignity and piety may indeed bring rich rewards from the Nine.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+I had a very pleasant visit with Arriana Valga recently. The castle was very comfortable, and her new guard captain seems to be working out well.
+[DIALOGUE END]
+
+[CHARACTER: Upper-class citizen]
+[CONTEXT: Chorrol]
+[DIALOGUE START]
+Chorrol appears to be clean, prosperous, and well-ordered. Countess Arriana, her staff and guard is to be praised.
+[DIALOGUE END]
+
+[CHARACTER: Shopkeeper]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Have a look at my wares. I’m sure there’s something to suit you.
+[DIALOGUE END]
+
+[CHARACTER: Shopkeeper]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+What can I interest you in?
+[DIALOGUE END]
+
+[CHARACTER: Shopkeeper]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Can I interest you in some of my wares?
+[DIALOGUE END]
+
+[CHARACTER: Shopkeeper]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Only quality goods for sale here. What can I interest you in?
+[DIALOGUE END]
+
+[CHARACTER: Shopkeeper]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+I offer the finest goods and lowest prices in all Cyrodiil.
+[DIALOGUE END]
+
+[CHARACTER: Shopkeeper]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+May I interest you in some of my fine wares?
+[DIALOGUE END]
+
+[CHARACTER: Shopkeeper]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Let’s do business.
+[DIALOGUE END]
+
+[CHARACTER: Shopkeeper]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Have a look around. You won’t find better prices in all Tamriel.
+[DIALOGUE END]
+
+[CHARACTER: Alchemist]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+You never know when you might need a good strong potion. Best to stock up now while you can!
+[DIALOGUE END]
+
+[CHARACTER: Alchemist]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+I have potions, and everything you need to make your own. What will it be?
+[DIALOGUE END]
+
+[CHARACTER: Bookseller]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Looking for some reading material? You've come to the right place.
+[DIALOGUE END]
+
+[CHARACTER: Bookseller]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Need a book? You've come to the right place.
+[DIALOGUE END]
+
+[CHARACTER: Clothier]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+I would love to put you in some of my fine garments.
+[DIALOGUE END]
+
+[CHARACTER: Clothier]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Need new clothing? I have a fantastic selection.
+[DIALOGUE END]
+
+[CHARACTER: Ostler]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Looking to buy a horse? I have some fine animals for sale.
+[DIALOGUE END]
+
+[CHARACTER: Ostler]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Need a new mount? I have fine horses for sale here.
+[DIALOGUE END]
+
+[CHARACTER: Pawnbroker]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Looking to lighten your load, but fill up your coin purse?
+[DIALOGUE END]
+
+[CHARACTER: Pawnbroker]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+I'll buy just about anything, for the right price.
+[DIALOGUE END]
+
+[CHARACTER: Publican]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Need a bite to eat? Maybe something to wash it down with?
+[DIALOGUE END]
+
+[CHARACTER: Publican]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+A little food and drink will do you some good.
+[DIALOGUE END]
+
+[CHARACTER: Smith]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Perhaps you need new armor? A weapon? I have a large selection of both.
+[DIALOGUE END]
+
+[CHARACTER: Smith]
+[CONTEXT: Bartering]
+[DIALOGUE START]
+Armor, weapons, I have it all. How may I help you?
+[DIALOGUE END]
