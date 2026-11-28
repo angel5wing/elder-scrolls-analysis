@@ -1,4 +1,4 @@
-# Architectures of the Uncanny: A Comparative Analysis of Sequence Models in NPC Dialogue Generation
+# You Have My Ear, Citizen: A Comparative Analysis of Sequence Models in _Oblivion's_ NPC Dialogue Generation
 
 ![funny NPC](assets/funny%20haha%20photo.png)
 
