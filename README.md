@@ -102,4 +102,8 @@ Dobilas, S. (2022). GRU Recurrent Neural Networks - A Smart Way to Predict Seque
 
 Toderici, G., Vincent, D., Johnston, N., Hwang, S.J., Minnen, D., Shor, J. and Covell, M. (2017) ‘Full resolution image compression with recurrent neural networks’, _Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)_, pp. 5306–5314.
 
-The wonderful brain of Samir Rajesh c:
+The brilliant mind of Samir Rajesh! c:
+
+## AI Disclosure
+
+[Here is a chatlog](https://claude.ai/share/5b1d9909-5046-4eb8-b7d4-4b434a287e9e) that I used to debug my code during the transfer learning phase of this project. Essentially I kept running into SSL certificate errors that I didn't understand as well as variable/scoping issues when trying to download GPT-2 weights from HuggingFace.
