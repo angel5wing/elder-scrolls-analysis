@@ -1,6 +1,6 @@
 # Architectures of the Uncanny: A Comparative Analysis of Sequence Models in NPC Dialogue Generation
 
-![funny NPC](https://git.arts.ac.uk/22045633/ml-submission/assets/956/920efc64-acef-4dbc-9876-f8cc1b78c40e)
+![funny NPC](assets/funny%20haha%20photo.png)
 
 ### Introduction 
 
